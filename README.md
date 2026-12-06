@@ -54,7 +54,7 @@ En el último tramo dejamos de repetir código y empezamos a modularizar:
 
 ### Pasos para correrlo
 
-1. Abre `Guia_2.ipynb` en Google Colab o Jupyter.
+1. Abre `Guía_2_Trimestre_1.ipynb` en Google Colab o Jupyter.
 
 2. Ve ejecutando cada celda en orden (`Ctrl + Enter` o `Shift + Enter`).
 
